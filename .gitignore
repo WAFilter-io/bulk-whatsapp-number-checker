@@ -1,0 +1,10 @@
+target/
+__pycache__/
+.venv/
+node_modules/
+.env
+*.exe
+
+# Results and customer lists do not belong in git
+results*.csv
+on-whatsapp*.csv
